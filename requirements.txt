@@ -1,0 +1,15 @@
+# --- Core ---
+streamlit
+pandas
+numpy
+requests
+yfinance
+nltk
+python-dotenv
+
+# --- Optional AI / LLM Support ---
+openai
+httpx
+
+# --- For cloud deployment ---
+gunicorn
